@@ -4,7 +4,7 @@
 
 [![平台](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)](#) [![许可](https://img.shields.io/badge/license-MIT-green)](https://github.com/haoyougen01/vehicle-inspection-helper/blob/main/LICENSE) [![最新版本](https://img.shields.io/github/v/release/haoyougen01/vehicle-inspection-helper?label=release&color=blue)](https://github.com/haoyougen01/vehicle-inspection-helper/releases/latest)
 
-**下载**：[Releases → VehicleInspectionHelper-v1.0.1-win64.zip](https://github.com/haoyougen01/vehicle-inspection-helper/releases/latest) ｜ **源码**：[vehicle-inspection-helper](https://github.com/haoyougen01/vehicle-inspection-helper)
+**下载**：[Releases → VehicleInspectionHelper-v1.0.2-win64.zip](https://github.com/haoyougen01/vehicle-inspection-helper/releases/latest) ｜ **源码**：[vehicle-inspection-helper](https://github.com/haoyougen01/vehicle-inspection-helper)
 
 ---
 
@@ -20,7 +20,7 @@
 | 模块 | 用途 | 数据去向 |
 |---|---|---|
 | **临时车辆查询** | 随手算一台车的检验节点，不建档案 | 只写「查询历史.csv」留痕，**不进台账** |
-| **存量车跟踪管理** | 长期管理的车辆台账：增删改、导入导出、逾期提醒 | 读写「车辆跟踪库.csv」 |
+| **存量车跟踪管理** | 长期管理的车辆台账：增删改、**点表头排序**、导入导出（**含近 20 年检验节点**）、逾期提醒 | 读写「车辆跟踪库.csv」 |
 
 ## 三十秒上手
 
@@ -29,6 +29,8 @@
 2. 双击 车辆年检助手.exe
 3. 查询页填「产权登记日期」+ 选「车辆类型」+ 勾「是否发生事故」→ 立即出结果
 4. 要长期管理 → 切到「存量车跟踪」→ 新增车辆 或「导入 Excel 入库」（车型可按表头自动判定）
+5. 台账页**点表头即可排序**（车牌 / 车架号 / 登记日期 / 车龄 / 下次截止 / 处置）；
+   「导出跟踪库」会附带**每台车近 20 年的全部检验节点**
 ```
 
 数据全部落在 exe 同目录的两个 csv 里，**整个文件夹拷走就是完整迁移**，删掉 csv 即清空。
